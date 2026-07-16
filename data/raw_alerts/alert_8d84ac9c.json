@@ -1,0 +1,13 @@
+{
+  "alert_id": "8d84ac9c",
+  "timestamp": "2026-07-16T09:44:35.988989+00:00",
+  "source": "simulated_ids",
+  "src_ip": "203.0.113.10",
+  "alert_type": "web_exploit_attempt",
+  "severity_raw": "low",
+  "details": {
+    "attempts": 1,
+    "target_port": 80,
+    "username_tried": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "alert_id": "32ade11d",
+  "timestamp": "2026-07-16T09:44:35.997144+00:00",
+  "source": "simulated_ids",
+  "src_ip": "198.51.100.14",
+  "alert_type": "ssh_bruteforce",
+  "severity_raw": "low",
+  "details": {
+    "attempts": 25,
+    "target_port": 22,
+    "username_tried": "user"
+  }
+}

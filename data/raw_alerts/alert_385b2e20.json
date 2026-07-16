@@ -1,0 +1,13 @@
+{
+  "alert_id": "385b2e20",
+  "timestamp": "2026-07-16T09:44:35.993592+00:00",
+  "source": "simulated_ids",
+  "src_ip": "45.155.205.233",
+  "alert_type": "suspicious_login",
+  "severity_raw": "high",
+  "details": {
+    "attempts": 2,
+    "target_port": 443,
+    "username_tried": null
+  }
+}

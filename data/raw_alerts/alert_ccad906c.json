@@ -1,0 +1,13 @@
+{
+  "alert_id": "ccad906c",
+  "timestamp": "2026-07-16T09:44:35.994586+00:00",
+  "source": "simulated_ids",
+  "src_ip": "203.0.113.25",
+  "alert_type": "ssh_bruteforce",
+  "severity_raw": "low",
+  "details": {
+    "attempts": 25,
+    "target_port": 22,
+    "username_tried": "ubuntu"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "alert_id": "62e94c33",
+  "timestamp": "2026-07-16T09:44:36.009134+00:00",
+  "source": "simulated_ids",
+  "src_ip": "89.248.165.74",
+  "alert_type": "port_scan",
+  "severity_raw": "high",
+  "details": {
+    "attempts": 6,
+    "target_port": 80,
+    "username_tried": null
+  }
+}

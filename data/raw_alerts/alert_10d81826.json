@@ -1,0 +1,13 @@
+{
+  "alert_id": "10d81826",
+  "timestamp": "2026-07-16T09:44:35.999188+00:00",
+  "source": "simulated_ids",
+  "src_ip": "192.0.2.88",
+  "alert_type": "ssh_bruteforce",
+  "severity_raw": "low",
+  "details": {
+    "attempts": 43,
+    "target_port": 22,
+    "username_tried": "admin"
+  }
+}
