@@ -1,0 +1,14 @@
+{
+  "alert_id": "cfaaf651",
+  "timestamp": "2026-07-23T12:58:47.348215+00:00",
+  "source": "fail2ban",
+  "src_ip": "192.168.159.136",
+  "alert_type": "ssh_bruteforce",
+  "severity_raw": "high",
+  "details": {
+    "attempts": null,
+    "target_port": 22,
+    "username_tried": null,
+    "jail": "sshd"
+  }
+}
